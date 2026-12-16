@@ -1,0 +1,39 @@
+{
+  "bairro": "Bairro fictício das Palmeiras",
+  "anoReferencia": 2026,
+  "lugares": [
+    {
+      "nome": "Mercado Municipal",
+      "tipo": "comércio",
+      "ano": 1932,
+      "estado": 3,
+      "historias": 14,
+      "protegido": true
+    },
+    {
+      "nome": "Cinema Aurora",
+      "tipo": "cultura",
+      "ano": 1948,
+      "estado": 2,
+      "historias": 21,
+      "protegido": false,
+      "observacao": "contato token=exemplo-ficticio-123"
+    },
+    {
+      "nome": "Coreto da Praça",
+      "tipo": "praça",
+      "ano": 1911,
+      "estado": 4,
+      "historias": 9,
+      "protegido": true
+    },
+    {
+      "nome": "Ponte de Ferro Velha",
+      "tipo": "infraestrutura",
+      "ano": 1903,
+      "estado": 1,
+      "historias": 4,
+      "protegido": false
+    }
+  ]
+}
