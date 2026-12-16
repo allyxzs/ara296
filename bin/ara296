@@ -1,0 +1,5 @@
+#!/bin/sh
+# ARA 296 Patrimônio & Bairro — lançador TypeScript (Node 22+, zero dependências).
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/main.ts" "$@"
